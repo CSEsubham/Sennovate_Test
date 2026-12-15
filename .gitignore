@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python and pytest caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Local environment variables
+.env
+
+# Local identifier hashing key
+.hmac-key

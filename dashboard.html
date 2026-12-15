@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asset inspector · Local pipeline</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fa;color:#16243a;font:15px/1.5 system-ui,sans-serif}
+main,header div{width:min(1080px,92%);margin:auto}
+header{background:#15253c;color:white}
+header div,nav,.bar{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header div{height:64px;font-weight:650}
+svg{vertical-align:middle;color:#62ddbf}
+header span{margin-left:auto;color:#a8ccda;font:13px monospace}
+h1{font-size:clamp(28px,4vw,38px);letter-spacing:-1.4px;margin:32px 0 16px}
+a{color:#526277;text-decoration:none;font-weight:600;padding:10px 0}
+nav{border-bottom:1px solid #ccd6e0}
+[aria-current]{color:#006b58;box-shadow:0 3px #00876f}
+.refresh{margin-left:auto;background:#006b58;color:white;border-radius:8px;padding:8px 14px;margin-bottom:8px}
+.stats,section{background:white;border:1px solid #dce2eb;border-radius:14px;overflow:hidden}
+main{padding-bottom:36px}h2{font-size:21px;margin:32px 0 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:12px 0}
+.stats div{padding:18px 22px;color:#59677b;font-size:14px}
+.stats div+div{border-left:1px solid #e4eaf0}
+.stats strong{display:block;color:#15253c;font-size:30px}
+.stats div:nth-child(n+3) strong{color:#a75110}
+.bar{padding:16px 22px;justify-content:space-between}
+label{font-size:14px;cursor:pointer}input{accent-color:#006b58}
+section:has(input:checked) .single{display:none}
+summary,.head{display:grid;grid-template-columns:2fr 1.25fr 1.15fr .7fr 1.8fr 14px;gap:12px;align-items:center;border-top:1px solid #e4eaf0;padding:15px 22px}
+.head{background:#f7f9fc;font-size:12px;color:#59677b;font-weight:650}
+summary{cursor:pointer;list-style:none;overflow-wrap:anywhere;font-size:14px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"›";font-size:21px;color:#62718a}
+details[open] summary:after{transform:rotate(90deg)}
+summary:hover,details[open]{background:#f1faf8}
+small{display:block;color:#61718a;font:12px/1.8 monospace}
+mark,b{display:inline-block;border-radius:6px;margin:2px;padding:3px 7px;font:600 12px system-ui}
+mark{background:#fff0d8;color:#8a4705}b{background:#dff6ef;color:#006b58}
+pre{margin:0;padding:18px 24px;background:#15253c;color:#b5f6e4;overflow:auto}
+p{color:#556680;font-size:14px;margin-bottom:36px}
+.notice{padding:24px;text-align:center}.notice:empty{display:none}
+@media(max-width:760px){
+.stats{grid-template-columns:1fr 1fr}.stats div{padding:12px}
+.head{display:none}summary{grid-template-columns:1fr 1fr;padding:14px}
+summary span:first-child{grid-column:1/-1}
+summary code:before{content:"Risk score "}
+.bar{font-size:13px;padding-left:12px}
+nav{gap:12px;font-size:14px}header span{font-size:11px}
+}
+</style>
+<header><div><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 9 16 2 30 9 16 16Z M2 16 16 23 30 16 M2 23 16 30 30 23"/></svg>Local pipeline<span>READ ONLY</span></div></header>
+<main>
+<h1>Asset inspector</h1>
+<nav>$links<a class="refresh" href="">↻ Refresh</a></nav>
+<p>Tenant and owner IDs are shortened HMACs. Select a row to see the full hashes. Quoted scores are text. Only the region is shown from metadata.</p>
+$sections
+</main>
+</html>
